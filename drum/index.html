@@ -40,9 +40,6 @@
     <script src="sketch.js"></script>
     <button class = "button button1" id="btn">play</button>
       <script type="module">
-    import { DrumMachine, getDrumMachineNames } from "https://unpkg.com/smplr/dist/index.mjs"; // needs to be a url
-    const context = new AudioContext(); // create the audio context
-    const drums = DrumMachine(context, { instrument: "TR-808" });
 
 
     document.getElementById("btn").onclick = () => {

@@ -47,8 +47,31 @@ function setup()
   if (location.protocol === 'https:' && window.self === window.top) {
     showDesktopQr();
   }
+  
 
   
+}
+async function setup() {
+  createCanvas(windowWidth, windowHeight);
+  lockGestures();
+
+  // on a laptop, show a QR code of this page so you can open it on your phone
+  if (location.protocol === 'https:' && window.self === window.top) {
+    showDesktopQr();
+  }
+
+  enableSoundTap('Tap to turn on sound');
+
+  // smplr is a newer kind of library, a module, so it is loaded here and not in index.html
+  let smplr = await import('https://cdn.jsdelivr.net/npm/smplr@1.0.0/dist/index.mjs');
+  instrument = smplr.Soundfont(audio, { instrument: "TR-808" });
+  // there is no await here, so draw() starts straight away and says 'loading'
+  instrument.ready.then(function () {
+    instrumentReady = true;
+  }).catch(function (error) {
+    loadProblem = 'The instrument did not load. Check the network.';
+    console.log(error);
+  });
 }
 
 // ==============================================
