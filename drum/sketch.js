@@ -49,6 +49,17 @@ function setup()
   }
   
 
+let keys = ['C4', 'D4', 'E4', 'G4', 'A4', 'C5', 'D5', 'E5'];
+let instrumentName = ''; // try 'vibraphone', 'kalimba', 'celesta' or 'acoustic_grand_piano'
+let velocity = 100;             // how hard each note is struck, from 0 to 127
+
+let instrument= 'TR-808';              // the marimba, from smplr
+let instrumentReady = false; // true once its recordings have arrived
+let loadProblem = '';
+let lastKey = -1;            // the key struck last
+let struckAt = 0;            // when, in milliseconds
+
+
   
 }
 async function setup() {
