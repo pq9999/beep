@@ -50,7 +50,7 @@ function setup()
     showDesktopQr();
   }
   
-
+}
 
 let instrumentName = 'TR-808'; // try 'vibraphone', 'kalimba', 'celesta' or 'acoustic_grand_piano'
 let velocity = 100;             // how hard each note is struck, from 0 to 127
@@ -65,7 +65,7 @@ let struckAt = 0;            // when, in milliseconds
 
 
   
-}
+
 async function setup() {
 
   // smplr is a newer kind of library, a module, so it is loaded here and not in index.html
