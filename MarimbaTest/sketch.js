@@ -112,7 +112,7 @@ function mousePressed() {
   }
 
   // 1. read the tap. 2. map it onto a key. 3. strike that note.
-  let k = constrain(floor(orientationX*70), 0, keys.length - 1);
+  let k = constrain(floor(orientationX / width * keys.length), 0, keys.length - 1);
   instrument.start({ note: keys[k], velocity: velocity });
   lastKey = k;
   struckAt = millis();
