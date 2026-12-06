@@ -55,7 +55,7 @@ function setup()
 let instrumentName = 'TR-808'; // try 'vibraphone', 'kalimba', 'celesta' or 'acoustic_grand_piano'
 let velocity = 100;             // how hard each note is struck, from 0 to 127
 
-let instrument= 'TR-808';              // the marimba, from smplr
+let instrument;             // the marimba, from smplr
 let instrumentReady = false; // true once its recordings have arrived
 let loadProblem = '';
 let lastKey = -1;            // the key struck last
