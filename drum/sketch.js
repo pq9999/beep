@@ -172,7 +172,6 @@ function draw()
         text("Tap the screen to enable\\nmotion sensors", width/2, height/2 + 20);
     }
 
-  function doot(){}
   
 }
 
@@ -196,18 +195,6 @@ function buttonPress(){
     document.getElementById("btn").onclick = () => {
       context.resume(); // enable audio context after a user interaction
       instrument.start({ note: "kick"}); // play the note
-      if (orientationX > 0.1) {
-        const context = new AudioContext(); // create the audio context
-        instrument.start({ note: "snare" });
-      } else if (orientationX < -0.1) {
-        const context = new AudioContext(); // create the audio context
-        instrument.start({ note: "hat" });
-      } else if (orientationX < 0.2) {
-        const context = new AudioContext(); // create the audio context
-        instrument.start({ note: "clap" });
-      } else if (orientationX < 0.3) {
-        const context = new AudioContext(); // create the audio context
-        instrument.start({ note: "rim" });
-      }
+
     }
     };
