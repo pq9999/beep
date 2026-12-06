@@ -86,11 +86,16 @@ function draw() {
   }
   textAlign(LEFT, BASELINE);
 
+  orientationX = rotationX;
+
   // the labels sit in the top 70 pixels
+ 
+
   noStroke();
   fill(255);
   textSize(16);
   text('smplr · ' + instrumentName, 20, 30);
+  text("X: " + orientationX.toFixed(1) + "°", width/2, height/2 - 80);
   if (!unlocked) {
     text('tap to turn on sound', 20, 52);
   } else if (loadProblem !== '') {
