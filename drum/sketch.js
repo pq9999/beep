@@ -49,7 +49,7 @@ function setup()
   }
   
 
-let keys = ['C4', 'D4', 'E4', 'G4', 'A4', 'C5', 'D5', 'E5'];
+
 let instrumentName = 'TR-808'; // try 'vibraphone', 'kalimba', 'celesta' or 'acoustic_grand_piano'
 let velocity = 100;             // how hard each note is struck, from 0 to 127
 
@@ -190,7 +190,7 @@ function mouseReleased()
     return false;
 }
 
-
+function buttonPress(){
     document.getElementById("btn").onclick = () => {
       context.resume(); // enable audio context after a user interaction
       drums.start({ note: "kick"}); // play the note
@@ -207,4 +207,5 @@ function mouseReleased()
         const context = new AudioContext(); // create the audio context
         drums.start({ note: "rim" });
       }
+    }
     };
