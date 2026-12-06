@@ -21,6 +21,16 @@ let keys = ['C4', 'D4', 'E4', 'G4', 'A4', 'C5', 'D5', 'E5'];
 let instrumentName = 'marimba'; // try 'vibraphone', 'kalimba', 'celesta' or 'acoustic_grand_piano'
 let velocity = 100;             // how hard each note is struck, from 0 to 127
 
+let orientationX = 0;  // Current rotation around X axis (front/back tilt)
+let orientationY = 0;  // Current rotation around Y axis (left/right tilt)
+let orientationZ = 0;  // Current rotation around Z axis (device rotation)
+
+// Variables to store rotational velocity
+let velocityX = 0;     // Change in X rotation per frame
+let velocityY = 0;     // Change in Y rotation per frame
+let velocityZ = 0;     // Change in Z rotation per frame
+
+
 let instrument;              // the marimba, from smplr
 let instrumentReady = false; // true once its recordings have arrived
 let loadProblem = '';
@@ -37,6 +47,9 @@ async function setup() {
   }
 
   enableSoundTap('Tap to turn on sound');
+
+  enableGyroTap('Tap screen to enable motion sensors');
+    
 
   // smplr is a newer kind of library, a module, so it is loaded here and not in index.html
   let smplr = await import('https://cdn.jsdelivr.net/npm/smplr@1.0.0/dist/index.mjs');
@@ -99,7 +112,7 @@ function mousePressed() {
   }
 
   // 1. read the tap. 2. map it onto a key. 3. strike that note.
-  let k = constrain(floor(mouseX / width * keys.length), 0, keys.length - 1);
+  let k = constrain(floor(orientationX*70), 0, keys.length - 1);
   instrument.start({ note: keys[k], velocity: velocity });
   lastKey = k;
   struckAt = millis();
