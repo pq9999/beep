@@ -96,6 +96,7 @@ function draw() {
   textSize(16);
   text('smplr · ' + instrumentName, 20, 30);
   text("X: " + orientationX.toFixed(1) + "°", width/2, height/2 - 80);
+  text("mouse: " + mousex.toFixed(1) + "°", width/2, height/2 - 60);
   if (!unlocked) {
     text('tap to turn on sound', 20, 52);
   } else if (loadProblem !== '') {
