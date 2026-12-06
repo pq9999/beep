@@ -89,9 +89,6 @@ async function setup() {
   });
 }
 
-// ==============================================
-// DRAW FUNCTION - Runs continuously
-// ==============================================
 function draw() 
 {
     // Clear the screen
@@ -172,9 +169,9 @@ function draw()
         text("Tap the screen to enable\\nmotion sensors", width/2, height/2 + 20);
     }
 
+  function doot(){}
   
 }
-
 // ==============================================
 // INPUT EVENT FUNCTIONS
 // ==============================================
