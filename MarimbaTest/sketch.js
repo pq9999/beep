@@ -52,7 +52,7 @@ async function setup() {
     
 
   // smplr is a newer kind of library, a module, so it is loaded here and not in index.html
-  let smplr = await import('https://cdn.jsdelivr.net/npm/smplr@1.0.0/dist/index.mjs');
+  let smplr = await import('https://unpkg.com/smplr/dist/index.mjs');
   instrument = smplr.Soundfont(audio, { instrument: instrumentName });
   // there is no await here, so draw() starts straight away and says 'loading'
   instrument.ready.then(function () {
