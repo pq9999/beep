@@ -18,7 +18,7 @@ function userSetupComplete() {
 // the feel of the piece. change these before you change anything else.
 // C major pentatonic: five notes to an octave, and none of them clash.
 let keys = ['C4', 'D4', 'E4', 'G4', 'A4', 'C5', 'D5', 'E5'];
-let instrumentName = 'SplendidGrandPiano'; // try 'vibraphone', 'kalimba', 'celesta' or 'acoustic_grand_piano'
+let instrumentName = 'ElectricPiano'; // try 'vibraphone', 'kalimba', 'celesta' or 'acoustic_grand_piano'
 let velocity = 100;             // how hard each note is struck, from 0 to 127
 
 let orientationX = 0;  // Current rotation around X axis (front/back tilt)
@@ -52,7 +52,7 @@ async function setup() {
     
 
   // smplr is a newer kind of library, a module, so it is loaded here and not in index.html
-  let smplr = await import('https://unpkg.com/smplr/dist/index.mjs');
+  let smplr = await import('https://cdn.jsdelivr.net/npm/smplr@1.0.0/dist/index.mjs');
   instrument = smplr.Soundfont(audio, { instrument: instrumentName });
   // there is no await here, so draw() starts straight away and says 'loading'
   instrument.ready.then(function () {
