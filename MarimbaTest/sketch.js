@@ -17,7 +17,7 @@ function userSetupComplete() {
 
 // the feel of the piece. change these before you change anything else.
 // C major pentatonic: five notes to an octave, and none of them clash.
-let keys = ['C4', 'D4', 'E4', 'G4', 'A4', 'C5', 'D5', 'E5'];
+let keys = ['C4', 'D4', 'E4', 'G4', 'A4', 'C5', 'D5', 'E5', 'G5', 'A5', 'C6', 'D6', 'E6', 'G6', 'A6', 'C7',];
 let instrumentName = 'electric_piano_1'; // try 'vibraphone', 'kalimba', 'celesta' or 'acoustic_grand_piano'
 let velocity = 100;             // how hard each note is struck, from 0 to 127
 
