@@ -71,14 +71,15 @@ function draw() {
   let glow = map(millis() - struckAt, 0, 600, 1, 0, true);
   textAlign(CENTER, CENTER);
   for (let i = 0; i < keys.length; i++) {
-    stroke(20);
+    stroke(100);
     strokeWeight(4);
     if (i === lastKey) {
       fill(lerp(45, 255, glow), lerp(45, 200, glow), lerp(45, 0, glow));
     } else {
       fill(45);
     }
-    rect(i * w, 70, w, height - 160);
+    
+    rect(i * w, 250, w/2, (height - 160)/2, 100);
     noStroke();
     fill(255);
     textSize(16);
