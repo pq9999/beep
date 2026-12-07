@@ -67,7 +67,7 @@ function draw() {
   background(20);
 
   // the keys, low on the left, high on the right. the one struck last glows and fades.
-  let w = width / keys.length;
+  let w = width;
   let glow = map(millis() - struckAt, 0, 600, 1, 0, true);
   textAlign(CENTER, CENTER);
   for (let i = 0; i < keys.length; i++) {
@@ -83,7 +83,7 @@ function draw() {
     noStroke();
     fill(255);
     textSize(16);
-    text(keys[i], i * w + w / 2, height - 110);
+    text(keys[i], i * w/2 + w / 2, height - 110);
   }
   textAlign(LEFT, BASELINE);
 
