@@ -64,7 +64,7 @@ async function setup() {
 }
 
 function draw() {
-  background('green');
+  background('aqua');
 
 
   // Style the square.
