@@ -124,7 +124,7 @@ function mousePressed() {
   }
     fill('white');
     stroke('white');
-    strokeWeight(30);
+    strokeWeight(10);
     
 
   // 1. read the tap. 2. map it onto a key. 3. strike that note.
