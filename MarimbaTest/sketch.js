@@ -76,23 +76,23 @@ rect(width/1.3, height/5, 50, 50);
 
   // the keys, low on the left, high on the right. the one struck last glows and fades.
   let w = width / keys.length;
-  let glow = map(millis() - struckAt, 0, 600, 1, 0, true);
-  textAlign(CENTER, CENTER);
-  for (let i = 0; i < keys.length; i++) {
-    stroke(100);
-    strokeWeight(4);
-    if (i === lastKey) {
-      fill(lerp(45, 255, glow), lerp(45, 200, glow), lerp(45, 0, glow));
-    } else {
-      fill(45);
-    }
-    // rect(50, 50, 100, 100, 100);
-    noStroke();
+  // let glow = map(millis() - struckAt, 0, 600, 1, 0, true);
+  // textAlign(CENTER, CENTER);
+  // for (let i = 0; i < keys.length; i++) {
+  //   stroke(100);
+  //   strokeWeight(4);
+  //   if (i === lastKey) {
+  //     fill(lerp(45, 255, glow), lerp(45, 200, glow), lerp(45, 0, glow));
+  //   } else {
+  //     fill(45);
+  //   }
+  //   // rect(50, 50, 100, 100, 100);
+  //   noStroke();
     
-    textSize(16);
-    text(keys[i], i * w/2 + w / 2, height - 110);
-  }
-  textAlign(LEFT, BASELINE);
+  //   textSize(16);
+  //   text(keys[i], i * w/2 + w / 2, height - 110);
+  // }
+ 
 
   orientationX = rotationX;
 
@@ -114,9 +114,9 @@ rect(width/1.3, height/5, 50, 50);
   } else {
     text('tap a key', 20, 52);
   }
-  fill(160);
-  textSize(13);
-  text('Every note is a recording, downloaded when the page opens.', 20, height - 12);
+  // fill(160);
+  // textSize(13);
+  // text('Every note is a recording, downloaded when the page opens.', 20, height - 12);
 }
 
 function mousePressed() {
@@ -150,3 +150,5 @@ function mouseReleased() {
 function windowResized() {
   resizeCanvas(windowWidth, windowHeight);
 }
+
+
