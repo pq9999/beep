@@ -74,49 +74,49 @@ rect(width/1.3, height/5, 50, 50);
   
   rect(0, height/1.3, 2000, 50);
 
-  // // the keys, low on the left, high on the right. the one struck last glows and fades.
-  // let w = width / keys.length;
-  // let glow = map(millis() - struckAt, 0, 600, 1, 0, true);
-  // textAlign(CENTER, CENTER);
-  // for (let i = 0; i < keys.length; i++) {
-  //   stroke(100);
-  //   strokeWeight(4);
-  //   if (i === lastKey) {
-  //     fill(lerp(45, 255, glow), lerp(45, 200, glow), lerp(45, 0, glow));
-  //   } else {
-  //     fill(45);
-  //   }
-  //   // rect(50, 50, 100, 100, 100);
-  //   noStroke();
+  // the keys, low on the left, high on the right. the one struck last glows and fades.
+  let w = width / keys.length;
+  let glow = map(millis() - struckAt, 0, 600, 1, 0, true);
+  textAlign(CENTER, CENTER);
+  for (let i = 0; i < keys.length; i++) {
+    stroke(100);
+    strokeWeight(4);
+    if (i === lastKey) {
+      fill(lerp(45, 255, glow), lerp(45, 200, glow), lerp(45, 0, glow));
+    } else {
+      fill(45);
+    }
+    // rect(50, 50, 100, 100, 100);
+    noStroke();
     
-  //   textSize(16);
-  //   text(keys[i], i * w/2 + w / 2, height - 110);
-  // }
-  // textAlign(LEFT, BASELINE);
+    textSize(16);
+    text(keys[i], i * w/2 + w / 2, height - 110);
+  }
+  textAlign(LEFT, BASELINE);
 
-  // orientationX = rotationX;
+  orientationX = rotationX;
 
-  // // the labels sit in the top 70 pixels
+  // the labels sit in the top 70 pixels
  
 
-  // noStroke();
-  // fill(255);
-  // textSize(16);
-  // text('smplr · ' + instrumentName, 20, 30);
-  // text("X: " + orientationX.toFixed(1) + "°", width/2, height/2 - 80);
-  // text("mouse: " + mouseX.toFixed(1) + "°", width/2, height/2 - 60);
-  // if (!unlocked) {
-  //   text('tap to turn on sound', 20, 52);
-  // } else if (loadProblem !== '') {
-  //   text(loadProblem, 20, 52);
-  // } else if (!instrumentReady) {
-  //   text('loading the recordings of each note…', 20, 52);
-  // } else {
-  //   text('tap a key', 20, 52);
-  // }
-  // fill(160);
-  // textSize(13);
-  // text('Every note is a recording, downloaded when the page opens.', 20, height - 12);
+  noStroke();
+  fill(255);
+  textSize(16);
+  text('smplr · ' + instrumentName, 20, 30);
+  text("X: " + orientationX.toFixed(1) + "°", width/2, height/2 - 80);
+  text("mouse: " + mouseX.toFixed(1) + "°", width/2, height/2 - 60);
+  if (!unlocked) {
+    text('tap to turn on sound', 20, 52);
+  } else if (loadProblem !== '') {
+    text(loadProblem, 20, 52);
+  } else if (!instrumentReady) {
+    text('loading the recordings of each note…', 20, 52);
+  } else {
+    text('tap a key', 20, 52);
+  }
+  fill(160);
+  textSize(13);
+  text('Every note is a recording, downloaded when the page opens.', 20, height - 12);
 }
 
 function mousePressed() {
