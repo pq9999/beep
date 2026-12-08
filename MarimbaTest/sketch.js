@@ -87,7 +87,7 @@ rect(width/1.3, height/5, 50, 50);
   //     fill(45);
   //   }
   //   // rect(50, 50, 100, 100, 100);
-  //   noStroke();
+    // noStroke();
     
   //   textSize(16);
   //   text(keys[i], i * w/2 + w / 2, height - 110);
@@ -99,21 +99,19 @@ rect(width/1.3, height/5, 50, 50);
   // the labels sit in the top 70 pixels
  
 
-  noStroke();
+  // noStroke();
   fill(255);
   textSize(16);
-  text('smplr · ' + instrumentName, 20, 30);
-  text("X: " + orientationX.toFixed(1) + "°", width/2, height/2 - 80);
-  text("mouse: " + mouseX.toFixed(1) + "°", width/2, height/2 - 60);
+  
+  // text("X: " + orientationX.toFixed(1) + "°", width/2, height/2 - 80);
+  // text("mouse: " + mouseX.toFixed(1) + "°", width/2, height/2 - 60);
   if (!unlocked) {
     text('tap to turn on sound', 20, 52);
   } else if (loadProblem !== '') {
     text(loadProblem, 20, 52);
   } else if (!instrumentReady) {
     text('loading the recordings of each note…', 20, 52);
-  } else {
-    text('tap a key', 20, 52);
-  }
+  } 
   // fill(160);
   // textSize(13);
   // text('Every note is a recording, downloaded when the page opens.', 20, height - 12);
@@ -124,10 +122,10 @@ function mousePressed() {
   if (!unlocked || !instrumentReady) {
     return false;
   }
-
-    stroke('red');
-    strokeWeight(20);
-    fill('red');
+    fill('white');
+    stroke('white');
+    strokeWeight(30);
+    
 
   // 1. read the tap. 2. map it onto a key. 3. strike that note.
   let k = constrain(floor(orientationX* keys.length), 0, keys.length - 1);
